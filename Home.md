@@ -6,10 +6,10 @@
 
 ## Índice
 
-* [Curriculum](##CV)
-* [Descripción técnica del equipo utilizado](##Equipo)
-* [Enlaces de interés](##Enlaces)
-* [Licencia](##Licencia)
+* [Curriculum](#CV)
+* [Descripción técnica del equipo utilizado](#Equipo)
+* [Enlaces de interés](#Enlaces)
+* [Licencia](#Licencia)
 
 ## CV  
 
